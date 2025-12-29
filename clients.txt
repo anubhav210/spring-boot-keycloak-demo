@@ -1,0 +1,8 @@
+b3b0b866-87e2-4e5f-b4d2-d36d3a9a5bb4 account
+da14b888-cca9-4c07-8efe-1d155be6a690 account-console
+43164b7c-349c-46d3-b910-0b5a1c051692 admin-cli
+91fc2a86-506e-4001-b3ed-625acd6ceb99 angular-client
+7539dd45-0fc5-4ad3-8b10-96c15f565e75 broker
+2fbb82ba-5656-4c71-98a5-cefacea5bf42 realm-management
+2ff57cba-2163-4020-8b8b-c16512373aab security-admin-console
+445383a0-7e81-491b-8397-bea9ffda4725 spring-boot-client

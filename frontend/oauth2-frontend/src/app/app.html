@@ -1,0 +1,25 @@
+<div class="container">
+  <h1>{{ title }}</h1>
+
+  <div *ngIf="!authService.isLoggedIn">
+    <button (click)="login()">Login</button>
+    <a href="http://localhost:8085/realms/oauth2demo/account" target="_blank">Register</a>
+  </div>
+
+  <div *ngIf="authService.isLoggedIn">
+    <p>Welcome, {{ getUserName() }}!</p>
+    <p>Roles: {{ authService.hasRole('USER') ? 'USER' : '' }} {{ authService.hasRole('ADMIN') ? 'ADMIN' : '' }}</p>
+    <button (click)="logout()">Logout</button>
+  </div>
+
+  <div *ngIf="authService.isLoggedIn" class="endpoints">
+    <h2>Test Endpoints</h2>
+    <button (click)="callPublic()">Call Public Endpoint</button>
+    <button (click)="callUser()" *ngIf="authService.hasRole('USER')">Call User Endpoint</button>
+    <button (click)="callAdmin()" *ngIf="authService.hasRole('ADMIN')">Call Admin Endpoint</button>
+  </div>
+
+  <div class="response">
+    <p>{{ response }}</p>
+  </div>
+</div>
