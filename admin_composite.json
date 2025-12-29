@@ -1,0 +1,1 @@
+{"name": "ADMIN", "composite": true, "composites": {"realm": ["read:admin"]}}

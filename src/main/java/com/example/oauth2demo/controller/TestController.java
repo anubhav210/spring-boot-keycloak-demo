@@ -25,4 +25,10 @@ public class TestController {
     public String adminEndpoint(@AuthenticationPrincipal Jwt jwt) {
         return "Hello " + jwt.getClaimAsString("preferred_username") + ", you have ADMIN role!";
     }
+
+    @GetMapping("/admin/permission")
+    @PreAuthorize("hasAuthority('read:admin')")
+    public String adminPermissionEndpoint(@AuthenticationPrincipal Jwt jwt) {
+        return "Hello " + jwt.getClaimAsString("preferred_username") + ", you have read:admin permission!";
+    }
 }

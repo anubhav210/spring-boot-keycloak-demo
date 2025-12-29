@@ -59,4 +59,11 @@ export class App implements OnInit {
       error => this.response = 'Error: ' + error.message
     );
   }
+
+  callAdminPermission() {
+    this.http.get('http://localhost:8080/admin/permission', { responseType: 'text', headers: this.getHeaders() }).subscribe(
+      data => this.response = data,
+      error => this.response = 'Error: ' + error.message
+    );
+  }
 }

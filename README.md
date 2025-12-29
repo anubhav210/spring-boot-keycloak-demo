@@ -77,5 +77,6 @@ npm start
 - User self-registration
 - 2FA with TOTP
 - RBAC (USER/ADMIN roles)
+- Permission-based access control (e.g., read:admin permission)
 - JWT token validation
-- REST API with role-based access
+- REST API with role and permission-based access

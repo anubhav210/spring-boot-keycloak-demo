@@ -17,6 +17,7 @@
     <button (click)="callPublic()">Call Public Endpoint</button>
     <button (click)="callUser()" *ngIf="authService.hasRole('USER')">Call User Endpoint</button>
     <button (click)="callAdmin()" *ngIf="authService.hasRole('ADMIN')">Call Admin Endpoint</button>
+    <button (click)="callAdminPermission()" *ngIf="authService.hasRole('ADMIN')">Call Admin Permission Endpoint</button>
   </div>
 
   <div class="response">
